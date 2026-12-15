@@ -1,5 +1,5 @@
 import { nhsukEleventyPlugin } from '@x-govuk/nhsuk-eleventy-plugin'
-import yaml from 'js-yaml'
+import { load } from 'js-yaml'
 
 const serviceName = 'Digital prevention services (DPSP)'
 
@@ -111,7 +111,7 @@ export default function (eleventyConfig) {
   })
 
   // Allow YAML to be used for data
-  eleventyConfig.addDataExtension('yaml', (contents) => yaml.load(contents))
+  eleventyConfig.addDataExtension('yaml', (contents) => load(contents))
 
   // Passthrough
   eleventyConfig.addPassthroughCopy('./app/assets/images')
