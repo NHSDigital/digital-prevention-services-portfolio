@@ -1,3 +1,3 @@
-Digital Prevention Services Portfolio (DPSP) is part of NHS England.
+Digital Prevention Services is built by teams across the country. For the NHS, by the NHS.
 
-We design, build, deliver and operate critical national digital infrastructure across vaccinations, screening, children’s health, home testing, and personalised prevention. Read more about Digital Prevention Services at https://www.digital-prevention-services.nhs.uk/about/
+Read more at https://www.digital-prevention-services.nhs.uk/about/
